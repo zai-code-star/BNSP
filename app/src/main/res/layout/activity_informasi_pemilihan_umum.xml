@@ -1,0 +1,72 @@
+<!-- res/layout/activity_informasi_pemilihan_umum.xml -->
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    tools:context=".InformasiPemilihanUmumActivity">
+
+    <!-- Elemen UI untuk menampilkan informasi Pemilihan Umum -->
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Informasi"
+        android:textSize="24sp"
+        android:gravity="center"
+        android:textStyle="bold"
+        android:layout_marginBottom="24dp"/>
+
+    <TextView
+        android:id="@+id/tvJudul"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Pemilihan Umum 2024"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:paddingBottom="20dp"/>
+
+
+    <TextView
+        android:id="@+id/tvTanggalLokasi"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Tanggal Pemilihan: 14 Februari 2024\nTempat Pemilihan: Lapangan Arcawinagun"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:paddingBottom="16dp"/>
+
+    <TextView
+        android:id="@+id/tvSyaratKetentuan"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Syarat dan Ketentuan:\n1. Hanya warga negara yang terdaftar yang berhak memberikan suara.\n2. Pastikan membawa KTP atau dokumen identitas resmi lainnya.\n3. Pastikan Anda memahami calon dan program kerja mereka sebelum memberikan suara."
+        android:textSize="16sp"
+        android:paddingBottom="16dp"/>
+
+    <TextView
+        android:id="@+id/tvProsedur"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Prosedur Pemilihan:\n1. Datang ke tempat pemilihan pada waktu yang ditentukan.\n2. Tunjukkan identitas resmi Anda kepada petugas.\n3. Pilih calon yang Anda dukung dengan mencoblos surat suara.\n4. Tempatkan surat suara ke dalam kotak suara."
+        android:textSize="16sp"
+        android:paddingBottom="16dp"/>
+
+    <TextView
+        android:id="@+id/tvPenting"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Penting:\n- Diharapkan agar semua warga negara ikut serta dalam proses pemilihan ini.\n- Pastikan untuk menjaga suasana aman dan tertib selama proses pemilihan."
+        android:textSize="16sp"
+        android:textStyle="bold"
+        android:paddingBottom="16dp"/>
+
+    <TextView
+        android:id="@+id/tvTerimaKasih"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Terima kasih atas partisipasi Anda dalam membangun masa depan wilayah kita. Suara Anda memiliki dampak besar!"
+        android:textSize="16sp"/>
+</LinearLayout>

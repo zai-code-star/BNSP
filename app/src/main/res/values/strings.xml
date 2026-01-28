@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">BNSP</string>
+<string name="prompt_jenis_kelamin">Pilih Jenis Kelamin</string>
+</resources>

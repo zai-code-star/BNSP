@@ -1,0 +1,58 @@
+<!-- res/layout/activity_main.xml -->
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="KPU"
+        android:textSize="24sp"
+        android:gravity="center"
+        android:textStyle="bold"
+        android:layout_marginBottom="15dp"/>
+
+    <Button
+        android:id="@+id/btnInformasiPemilihanUmum"
+        android:layout_width="match_parent"
+        android:layout_height="108dp"
+        android:layout_marginTop="70dp"
+        android:background="@color/kuning"
+        android:elevation="4dp"
+        android:text="Informasi Pemilihan Umum"
+        android:textColor="#000000"/> <!-- Black text color -->
+
+    <Button
+        android:id="@+id/btnFormEntriData"
+        android:layout_width="match_parent"
+        android:layout_height="108dp"
+        android:layout_marginTop="8dp"
+        android:background="@color/kuning"
+        android:elevation="4dp"
+        android:text="Form Entri Data Calon Pemilih"
+        android:textColor="#000000"/> <!-- Black text color -->
+
+    <Button
+        android:id="@+id/btnMelihatInformasi"
+        android:layout_width="match_parent"
+        android:layout_height="108dp"
+        android:layout_marginTop="8dp"
+        android:background="@color/kuning"
+        android:elevation="4dp"
+        android:text="Melihat Informasi yang Sudah Dimasukkan"
+        android:textColor="#000000"/> <!-- Black text color -->
+
+    <Button
+        android:id="@+id/btnKeluar"
+        android:layout_width="match_parent"
+        android:layout_height="108dp"
+        android:layout_marginTop="8dp"
+        android:background="@color/kuning"
+        android:elevation="4dp"
+        android:text="Keluar"
+        android:textColor="#000000"/> <!-- Black text color -->
+</LinearLayout>

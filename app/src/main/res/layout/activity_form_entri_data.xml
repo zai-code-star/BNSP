@@ -1,0 +1,120 @@
+<!-- res/layout/activity_form_entri_data.xml -->
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Form Entry"
+            android:textSize="24sp"
+            android:gravity="center"
+            android:textStyle="bold"
+            android:layout_marginBottom="24dp"/>
+
+        <EditText
+            android:id="@+id/nikEditText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="NIK"/>
+
+        <EditText
+            android:id="@+id/namaEditText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Nama"/>
+
+        <EditText
+            android:id="@+id/noHpEditText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Nomor HP"/>
+
+        <Spinner
+            android:id="@+id/jenisKelaminSpinner"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:prompt="@string/prompt_jenis_kelamin"/>
+
+        <LinearLayout
+            android:layout_width="376dp"
+            android:layout_height="119dp"
+            android:orientation="horizontal">
+
+            <EditText
+                android:id="@+id/tanggalEditText"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:clickable="true"
+                android:focusable="false"
+                android:hint="Pilih Tanggal" />
+
+            <DatePicker
+                android:id="@+id/tanggalDatePicker"
+                android:layout_width="314dp"
+                android:layout_height="335dp" />
+
+
+            <Button
+                android:id="@+id/btnPilihTanggal"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Pilih Tanggal" />
+        </LinearLayout>
+
+        <EditText
+            android:id="@+id/alamatEditText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Alamat"/>
+
+        <Button
+            android:id="@+id/btnAksesLokasi"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:background="@color/kuning"
+            android:elevation="4dp"
+            android:textColor="#000000"
+            android:text="Akses Lokasi"/>
+
+        <Button
+            android:id="@+id/btnUnggahFoto"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:background="@color/kuning"
+            android:elevation="4dp"
+            android:textColor="#000000"
+            android:text="Unggah Foto"/>
+
+
+        <ImageView
+            android:id="@+id/photoImageView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:scaleType="centerCrop"
+            android:src="@drawable/placeholder_image" />
+
+        <Button
+            android:id="@+id/btnSubmit"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:background="@color/kuning"
+            android:elevation="4dp"
+            android:textColor="#000000"
+            android:text="Submit"/>
+
+
+
+    </LinearLayout>
+</ScrollView>
